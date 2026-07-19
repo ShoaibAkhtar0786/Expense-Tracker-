@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+     <link rel="stylesheet" href="style.css">
+     <script src="./index.js"></script>
+</head>
+
+<body>
+   <div class="conatiner">
+    <div class="box">
+        <section class="boxupper">
+            <h1>Expense Tracker</h1>
+
+            <div class="balance">
+                <h2>₹0</h2>
+                <h3>Your balance</h3>
+            </div>
+        </section>
+        <div class="transactioncontainer">
+            <h3>Transaction</h3>
+            <hr>
+
+            <div class="transactions">
+                <div class="transaction">
+                    <div class="left">
+                        <p>Example text</p>
+                        <p>+ ₹ 200 </p>
+                    </div>
+                    <div class="status credit"> C </div>
+                    
+                </div>
+                    <div class="transaction">
+                    <div class="left">
+                        <p>Example text</p>
+                        <p>+ ₹ 200 </p>
+                    </div>
+                    <div class="status debit"> D </div>
+                    
+                </div>
+            </div>
+           
+        </div>
+        <div>
+            <section class="transactionform">
+             <h3>
+                Add Transactions
+             </h3>
+             <div class="form">
+                <div class="inputs">
+                    <div class="formcontrol">
+                    <label for="text">Text</label>
+                <input type="text" placeholder="Enter Description" name="text" id="text">
+                </div>
+                 <div class="formcontrol">
+                    <label for="amount">Amount</label>
+                <input type="number" placeholder="Enter Amount" name="text" id="amount">
+                </div>
+                </div>
+                <div class="buttonscontainer">
+                    <button id="earnbtn">
+                        <p>₹ 0</p>
+                        <p>Earnings</p>
+                    </button>
+                    <button id="expbtn">
+                        <p>₹ 0</p>
+                        <p>Expense</p>
+                    </button>
+                </div>
+            </div>
+            </section>
+        </div>
+        
+    </div>
+   </div>
+</body>
+</html>
